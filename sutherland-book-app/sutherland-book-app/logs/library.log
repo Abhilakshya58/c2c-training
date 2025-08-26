@@ -1,0 +1,5 @@
+2025-08-16T15:09:18.817+05:30  INFO 14516 --- [http-nio-8383-exec-2] o.a.c.c.C.[.[localhost].[/library]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-16T15:09:18.817+05:30  INFO 14516 --- [http-nio-8383-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-16T15:09:18.817+05:30  INFO 14516 --- [http-nio-8383-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-08-16T15:09:18.817+05:30  INFO 14516 --- [http-nio-8383-exec-2] c.s.library.controller.BookController    : inside getBookById
+2025-08-16T15:09:39.454+05:30  INFO 14516 --- [http-nio-8383-exec-1] c.s.library.controller.BookController    : inside getAllBooks
